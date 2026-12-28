@@ -17,3 +17,6 @@ Standalone local OCR utility: Go CLI/validation plus small Rust helper; txt/md/i
 - `docs/` — Documentation → [map](<docs/AGENTS.md>)
 - `internal/` — Directory with 4 subdirectories and 1 files → [map](<internal/AGENTS.md>)
 - `tokenizer/` — Rust crate ocr-tokenize → [map](<tokenizer/AGENTS.md>)
+
+## Not indexed (generated/dependency/private)
+- `.git/`
